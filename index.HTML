@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante</title>
+</head>
+<body>
+    <main class="conteiner">
+        
+        <section class="menu">
+            <h1>Restaurante Do Mfs</h1>
+            <label>seleciona um prato:</label>
+            <select id='prato'>
+                <option value="0">seleciona seu prato:</option>
+                <option value="53">Lasanha R$53,00</option>
+                <option value="30">Arroz e feijao R$30,00</option>
+                <option value="120">Frango caipira R$120,00</option>
+                <option value="55">Frango frito R$55,00</option>
+                <option value="130">Picanha R$130,00</option>
+                <option value="20">Palha italiana R$20,00</option>
+                <option value="27">Tiramissu R$27,00</option>
+                 <option value="18">Batata R$18,00</option>
+            </select>
+
+            <div class="quantidade">
+                <label>Quantidade</label>
+                <input type="number" id="quantidade" max="10" value="1"/>
+
+            </div>
+            <button onclick="calculartotal()">calcular</button>
+
+            <p id="resultado"></p>
+        </section>
+
+    </main>
+    <script src=scripit2.js></script>
+    
+    
+</body>
+</html>
